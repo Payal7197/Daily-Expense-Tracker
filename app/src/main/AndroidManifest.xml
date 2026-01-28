@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.dailyexpensetracker">
+
+    <application
+        android:allowBackup="true"
+        android:label="Daily Expense Tracker"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DailyExpenseTracker">
+
+        <!-- Splash Activity - LAUNCHER -->
+        <activity
+            android:name="com.example.dailyexpensetracker.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DailyExpenseTracker">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity -->
+        <activity
+            android:name="com.example.dailyexpensetracker.MainActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <!-- Login Activity -->
+        <activity
+            android:name="com.example.dailyexpensetracker.LoginActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <!-- Admin Activity -->
+        <activity
+            android:name="com.example.dailyexpensetracker.AdminActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <!-- Signup Activity -->
+        <activity
+            android:name="com.example.dailyexpensetracker.SignupActivity"
+            android:exported="false" />
+
+        <!-- User Expense Activity -->
+        <activity
+            android:name="com.example.dailyexpensetracker.UserExpenseActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

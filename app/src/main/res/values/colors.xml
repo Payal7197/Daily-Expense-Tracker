@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm White Theme - Soft and comfortable colors -->
+    <color name="teal_soft">#D4A574</color>
+    <color name="teal_dark">#B8865B</color>
+    <color name="indigo_soft">#C9A961</color>
+    <color name="indigo_dark">#A68B4E</color>
+    <color name="background_dark">#FFF8F0</color>
+    <color name="card_dark">#FFFFFF</color>
+    <color name="accent_orange">#E8A87C</color>
+    <color name="accent_red">#D67B6B</color>
+    <color name="accent_green">#A8C69F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <!-- Text colors (user requested constant black visibility) -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#444444</color>
+</resources>
+
+

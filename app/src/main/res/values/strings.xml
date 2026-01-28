@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Expense Tracker</string>
+    <string name="today_total">Today\'s Total</string>
+    <string name="daily_cap">Daily Goal</string>
+    <string name="days_under_cap">Days Under Goal</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="expense_title">Expense Title</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="today_expenses">Today\'s Expenses</string>
+    <string name="no_expenses">No expenses today. Start tracking!</string>
+    <string name="insight">Tiny Insight</string>
+    <string name="set_daily_cap">Set Daily Goal</string>
+
+    <!-- Format Strings -->
+    <string name="daily_cap_format">₹%.0f</string>
+    <string name="currency_format">₹%.2f</string>
+    <string name="percentage_format">%.0f%%</string>
+
+    <!-- Categories list -->
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Bills</item>
+        <item>Fun</item>
+        <item>Other</item>
+    </string-array>
+</resources>
+
